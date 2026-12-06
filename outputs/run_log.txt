@@ -1,0 +1,9 @@
+[seed 42] best epoch 23  test {'RMSE': 2.190339355333214, 'MAE': 1.7258542565123673, 'R2': 0.7151272448968697}
+[seed 43] best epoch 31  test {'RMSE': 2.1872953737717427, 'MAE': 1.7232827419124237, 'R2': 0.7159184874604063}
+[seed 44] best epoch 20  test {'RMSE': 2.1894778048674706, 'MAE': 1.7251003409085208, 'R2': 0.7153513051411823}
+[ablation w=7] RMSE 2.220 ± 0.004
+[ablation w=14] RMSE 2.186 ± 0.002
+[ablation w=30] RMSE 2.189 ± 0.001
+[ablation w=60] RMSE 2.185 ± 0.002
+[ablation w=90] RMSE 2.191 ± 0.007
+done in 419.1 s
