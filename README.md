@@ -2,6 +2,8 @@
 
 Two-layer stacked LSTM (PyTorch) that predicts Melbourne's next-day minimum temperature from the previous 30 days, compared with persistence, a 7-day mean and Ridge regression on two unseen test years.
 
+**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/tgfdru/dl-course-project-cnn-lstm) (second tab: pick a date, get the LSTM forecast).
+
 ## Results (test 1989-1990, 730 days; LSTM = mean ± std of 3 seeds)
 
 | Model | RMSE (°C) | MAE (°C) | R² |
